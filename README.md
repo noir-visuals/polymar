@@ -1,4 +1,4 @@
-# POLYBOT — Polymarket BTC Up/Down 5m Paper Trader
+7# POLYBOT — Polymarket BTC Up/Down 5m Paper Trader
 
 A paper trading bot that watches Polymarket's BTC Up/Down 5-minute binary markets,
 uses technical analysis to predict direction, and paper-bets to grow $5 → $1,000.
@@ -58,3 +58,5 @@ polybot/
 - Polymarket API may require VPN in some regions
 - Falls back to BTC price simulation if all APIs are blocked
 - Reset portfolio via UI → Reset button or delete `polybot.db`
+
+-ayman
